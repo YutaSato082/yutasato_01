@@ -1,0 +1,162 @@
+/* 全体を整理した style.css */
+
+@font-face {
+  font-family: 'MyHelvetica';
+  src: url('fonts/HelveticaNowText-Regular.woff2') format('woff2');
+}
+
+/* ========== 全体の基本設定 ========== */
+body {
+  font-family: 'MyHelvetica', "游ゴシック", YuGothic, sans-serif;
+  margin: 0;
+  color: #4b4b4b;
+  background-color: #ffffff;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* ========== ヘッダー ========== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 30px;
+}
+
+a.site-title {
+  font-weight: normal;
+  font-size:1.3em;
+  text-decoration: none;
+  color: inherit;
+}
+
+header nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #4b4b4b;
+  padding: 0 15px;
+}
+/* style.css に追加 */
+
+header nav ul li a.active {
+  font-weight: normal;
+}
+
+/* ↓↓↓ このコードを追加 ↓↓↓ */
+header nav ul li a:hover {
+  opacity: 0.6; /* マウスを乗せたら少し薄くする */
+}
+
+/* ========== メインコンテンツ ========== */
+main {
+  padding: 0 30px;
+}
+
+/* --- ホームページの作品リスト --- */
+.projects-list {
+ padding-top: 50px;
+  padding-left: 0px;
+}
+
+.year-group {
+  display: block;
+  margin-bottom: 25px;
+}
+
+.year-title {
+  font-size: 1em;
+  font-weight: normal;
+  margin: 0 0 8px 0;
+}
+
+.project-link {
+  display: block;
+  text-decoration: none;
+  color: #4b4b4b;
+  margin-bottom: 7px;
+}
+
+.project-link:hover {
+  opacity: 0.6;
+}
+
+/* --- NOTE/ALBUMページの中央配置 --- */
+/* --- NOTE/ALBUMページの中央配置 --- */
+.content-center {
+  display: flex;
+  flex-direction: column; /* ← アイテムを縦に並べる指定 */
+  align-items: center;    /* 横方向の中央揃え */
+  padding: 80px;        /* 上下の余白を追加 */
+}
+
+/* --- イラスト（NOTEページ）のスタイル --- */
+.content-center img {
+  max-width: 20%;    /* イラストの横幅（この数値を変更） */
+  margin-bottom: 400px; /* イラスト下の余白（この数値を変更） */
+}
+
+/* style.css */
+
+/* --- 写真ページ専用（横並びレイアウト） --- */
+.layout-side-by-side {
+  display: flex;
+  padding: 30px 32px;
+}
+
+.year {
+  width: 15%;
+  flex-shrink: 0;
+}
+
+.album-photo {
+  width: 60%;         /* ← 写真ブロック"全体"の幅をここで調整 */
+  margin-left: auto;    /* これがブロック全体を右に寄せる */
+}
+
+.album-photo img {
+  width: 100%;        /* ← ブロックの中で写真が100%広がる */
+  margin-bottom: 40px;
+}
+/* --- PROFILEページなどの左寄せコンテンツ --- */
+.content-left {
+  /* padding-topのtypoを修正し、上下左右の余白を正しく設定 */
+  padding: 50px 50px 100px 32px;
+}
+
+.profile-info {
+  width: 100%;
+  text-align: left;
+}
+
+.profile-info h2 {
+  font-weight: normal;
+  font-size: 1em;
+}
+
+.profile-info p {
+  line-height: 1.8;
+}
+
+.profile-image {
+  width: 30%;
+  margin-top: 200px;
+}
+
+.profile-image img {
+  width: 50%;
+}
+/* style.css の一番下に追加 */
+
+/* --- プレイリストと画像の横並び用スタイル --- */
+.playlist-and-image {
+  display: flex;         /* 横並びにする */
+  align-items: center;     /* 高さを中央で揃える */
+  gap: 600px;             /* 2つの要素の間に30pxの隙間を作る */
+  margin-top: 20px;      /* 上の自己紹介文との間に余白を追加 */
+}
